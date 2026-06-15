@@ -1,0 +1,15 @@
+langchain==0.3.26
+langchain-core==0.3.69
+langchain-community==0.3.27
+langchain-text-splitters==0.3.8
+langgraph==0.5.3
+langsmith==0.3.45
+streamlit==1.47.0
+pinecone==7.3.0
+langchain-google-genai==2.1.8
+langchain-pinecone==0.2.11
+langchain-groq==0.3.6
+langchain-tavily==0.2.11
+requests==2.32.4
+pydantic==2.11.7
+python-dotenv==1.1.1
